@@ -1,0 +1,34 @@
+# Ortam ve IDE
+.venv/
+venv/
+.idea/
+__pycache__/
+*.pyc
+
+# Büyük raster / uydu verileri (yeniden üretilir, bkz. README)
+*.tif
+*.tiff
+*.nc
+*.SAFE/
+*.SAFE
+*.jp2
+
+# ACOLITE çıktıları (tek sahne ~865 MB)
+outputs/acolite/
+
+# Büyük ara dosyalar (kompozit ara durumu vb.)
+outputs/multiseason/_ara/
+*.npz
+*.npy
+*.zip
+*.tar.gz
+*.tgz
+
+# İşletim sistemi
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Yerel notlar (depoya yüklenmez)
+CLAUDE.md
+durum_ve_sonraki_adimlar.md
